@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "C 盘清理工具",
+    "description": "为 Agent 提供扫描、方案与带确认令牌的清理工具，只按固定白名单清理缓存和临时文件，安全地释放磁盘空间。",
+    "detail": "docs/DETAIL.md"
+  }
+}

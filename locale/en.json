@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Disk cleaner tools",
+    "description": "Adds scan, plan and confirm-gated apply tools so the agent can safely free space on Windows drives using a fixed cache/temp whitelist.",
+    "detail": "docs/DETAIL.md"
+  }
+}

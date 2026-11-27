@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-disk-clean
+      name: '@local/dsh-disk-clean'
+      config: {}

@@ -1,0 +1,27 @@
+{
+  "name": "@local/dsh-disk-clean",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Host-only DSH agent tools that turn a C-drive cleanup playbook into a scan / plan / confirm / apply workflow.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "engine.js",
+    "targets.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
